@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-white text-gray-800 font-sans">
+
+    <!-- Navbar -->
+    <nav class="flex justify-between items-center px-5 py-5 shadow-md bg-white fixed top-0 left-0 right-0 z-50">
+        <h1 class="text-purple-700 font-bold text-xl">Brooklyn</h1>
+
+        <!-- Menu -->
+        <ul class="space-x-8 hidden md:flex">
+            <a href="#home" class="hover:text-purple-600">Home</a>
+            <a href="#about" class="hover:text-purple-600">About</a>
+            <a href="#services" class="hover:text-purple-600">Services</a>
+            <a href="#skills" class="hover:text-purple-600">Skills</a>
+            <a href="#contact" class="hover:text-purple-600">Contact</a>
+        </ul>
+
+        <!-- Mobile Menu  -->
+        <button id="menuBtn" class="md:hidden text-purple-600 text-3xl">
+            &#9776;
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden bg-white shadow-md md:hidden flex flex-col px-5 py-4 space-y-3">
+        <a href="#home" class="hover:text-purple-600">Home</a>
+        <a href="#about" class="hover:text-purple-600">About</a>
+        <a href="#services" class="hover:text-purple-600">Services</a>
+        <a href="#skills" class="hover:text-purple-600">Skills</a>
+        <a href="#contact" class="hover:text-purple-600">Contact</a>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById("menuBtn").onclick = function () {
+            document.getElementById("mobileMenu").classList.toggle("hidden");
+        };
+    </script>
+
+    <!-- Content Starts After Navbar -->
+    <div class="pt-24">
+
+        <!-- Home -->
+        <section id="home" class="flex flex-col md:flex-row items-center px-7 py-10 gap-10">
+            <div class="md:w-1/2">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Hello, I'am Brooklyn Gutares</h2>
+                <p class="mb-6">I'm a Website Developer. Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Distinctio, a incidunt libero deserunt obcaecati quis cum, quibusdam autem expedita perspiciatis,
+                    exercitationem sunt accusamus eligendi ducimus suscipit dolore praesentium iusto ratione adipisci
+                    blanditiis. Eum impedit, magnam quaerat quibusdam, facere expedita beatae deserunt quia iure qui
+                    officia molestiae vitae? At a, commodi iste et consequatur perspiciatis iusto! Modi repellat
+                    inventore numquam eveniet dolorum ex velit. Vero tempore dolores iure perferendis, voluptas numquam!
+                </p>
+
+                <button class="bg-purple-700 text-white px-6 py-3 rounded-xl hover:bg-purple-800">
+                    Say Hello!
+                </button>
+            </div>
+
+            <div class="md:w-1/2">
+                <img src="man.jfif" class="w-full h-auto rounded-lg shadow-lg" alt="">
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="px-7 py-10">
+            <h3 class="text-3xl font-bold text-center mb-5">About</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error praesentium in omnis nobis explicabo
+                commodi voluptatem earum nemo vero ipsa vitae sapiente assumenda quod quis dolorem, corporis quas. Nobis
+                laborum, saepe quos unde soluta non iure neque tenetur placeat dicta perferendis veritatis quisquam ipsa
+                labore vero dolore corrupti aut similique quam odit molestiae fuga at. Aliquid nostrum totam cum! Fugit
+                nesciunt necessitatibus aspernatur possimus cum nam sit quibusdam, expedita quae alias maxime
+                recusandae. Vitae modi, qui cumque impedit tempora alias in quae repellendus est veritatis delectus,
+                numquam at tempore, aut fuga voluptas? Quidem reprehenderit voluptate doloribus laborum aut. Voluptate
+                est rerum eveniet ab et minima tempora omnis beatae reprehenderit asperiores. Doloremque nemo quis iste
+                eveniet ipsum ut vitae deleniti quia.</p>
+        </section>
+
+        <!-- Services -->
+        <section id="services" class="px-7 py-10">
+            <h3 class="text-3xl font-bold text-center mb-5">Services</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequatur iusto tempore id praesentium ea non
+                cumque placeat iste eligendi nisi autem dolore necessitatibus veritatis, commodi dignissimos sed quam.
+                Quibusdam exercitationem ex officiis, est maiores deserunt cumque tenetur porro obcaecati! Modi rem
+                cumque alias et recusandae quasi impedit dolores error architecto autem officiis veritatis eaque laborum
+                similique rerum, corrupti voluptatum eum. Atque, enim nisi sit saepe dolorem ab dolores tenetur ut
+                aperiam fuga nihil accusantium, labore beatae maxime a obcaecati laborum rerum distinctio doloremque et.
+                Maxime porro iusto iste consectetur tenetur, beatae quos quo reprehenderit. Necessitatibus quia
+                explicabo, quisquam deleniti, facilis omnis voluptates perferendis minima dolores ipsam dolor illo
+                ducimus laudantium hic odio blanditiis vitae cum quos ipsa earum rem laboriosam! Architecto blanditiis
+                ratione id nobis alias ducimus molestiae vero accusamus assumenda hic eius doloribus, quis velit
+                delectus, aperiam excepturi rem nulla quibusdam non eligendi consectetur sint minus. Cum, nemo placeat?
+            </p>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="px-7 py-10">
+            <h3 class="text-3xl font-bold text-center mb-5">Skills</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <p class="border p-4 rounded-lg shadow">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea
+                    voluptatum quo sunt. Nostrum impedit delectus sunt esse mollitia? Modi odio rerum doloribus
+                    voluptates, necessitatibus deleniti vitae ullam veniam tempore eius enim ratione quaerat, quo
+                    minima? Excepturi inventore architecto sunt iure, quae alias atque tempore, cum, provident animi
+                    odio minus officia.</p>
+                <p class="border p-4 rounded-lg shadow">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Expedita optio ullam eos aut voluptate accusantium delectus maiores ipsum dolore sint aliquid labore
+                    pariatur dolorem nostrum, facilis odit quia consequatur harum? Debitis provident explicabo officiis
+                    sapiente quae saepe asperiores. Quas non animi veniam incidunt magnam ipsam eius rem aut soluta.
+                    Sapiente!</p>
+                <p class="border p-4 rounded-lg shadow">Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus
+                    quidem similique amet et fugit, provident repellendus voluptate corporis maxime, accusantium
+                    incidunt repellat deserunt atque, qui voluptatum quae nihil. Ad saepe quasi eaque delectus, officia
+                    tenetur odit obcaecati exercitationem similique error sed accusantium quia autem. Odit nesciunt amet
+                    corporis porro esse.</p>
+                <p class="border p-4 rounded-lg shadow">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iusto
+                    enim laudantium aliquid voluptas itaque voluptatibus ullam atque beatae, earum, odio ut quasi
+                    quaerat voluptatem quidem officia qui aut aperiam ab vitae nihil. Quis nemo maxime repellendus amet
+                    assumenda. Porro ab optio omnis voluptatibus ipsam. Aspernatur delectus maxime expedita odit vero!
+                </p>
+            </div>
+        </section>
+
+        <footer id="contact" class="bg-green-200 py-12">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 px-5">
+
+                <div>
+                    <h2 class="text-3xl font-semibold text-center mb-6">Contact Us</h2>
+
+                    <label class="block mb-2 font-semibold">Name</label>
+                    <input class="w-full p-3 rounded-lg bg-slate-700 text-white mb-4" placeholder="Enter your name">
+
+                    <label class="block mb-2 font-semibold">Email</label>
+                    <input class="w-full p-3 rounded-lg bg-slate-700 text-white mb-4" placeholder="Enter your email">
+
+                    <label class="block mb-2 font-semibold">Message</label>
+                    <textarea class="w-full p-3 rounded-lg bg-slate-700 text-white h-40 mb-4"
+                        placeholder="Write your message"></textarea>
+
+                    <button class="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700">
+                        Send Message
+                    </button>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-lg">
+                    <h3 class="text-2xl font-bold mb-4">Creator Information</h3>
+
+                    <p class="mb-3 text-lg"><strong>Name:</strong> Yeasin Arafat</p>
+
+                    <p class="mb-3 text-lg"><strong>Email:</strong> yeasinarafat26271@gmail.com</p>
+
+                    <p class="mb-3 text-lg"><strong>Phone:</strong> +8801626-270165</p>
+
+                    <p class="mb-3 text-lg"><strong>Address:</strong> Dhaka, Bangladesh</p>
+                    <br>
+                    <br>
+                    Follow:
+                    <br>
+                    Facebook: Yeasin Arafat
+                    <br>
+                    Instragrame: may-be-yeasin2
+
+                    <p class="text-gray-600 mt-4">Everyone can contact anytime!</p>
+                </div>
+            </div>
+
+            <h6 class="text-center mt-10 text-gray-700">© 2025 Yeasin Arafat. All Rights Reserved.</h6>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
